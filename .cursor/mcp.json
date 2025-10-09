@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.cursor.sh/mcp.json",
+  "version": 1,
+  "clients": [
+    {
+      "name": "cursor",
+      "servers": [
+        {
+          "name": "sonnet-mcp-server",
+          "command": "node",
+          "args": ["./dist/index.js"],
+          "cwd": "./sonnet-mcp-server",
+          "env": {},
+          "autoRestart": true
+        }
+      ]
+    }
+  ]
+}
